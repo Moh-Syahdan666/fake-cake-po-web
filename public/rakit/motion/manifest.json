@@ -1,0 +1,74 @@
+{
+  "glaze_dark_pour": {
+    "frames": 77,
+    "duration": 2567,
+    "bytes": 117550,
+    "src": "/rakit/motion/glaze_dark_pour.webp?v=ingredients2"
+  },
+  "glaze_tiramisu_pour": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 44754,
+    "src": "/rakit/motion/glaze_tiramisu_pour.webp?v=ingredients2"
+  },
+  "topping_almond_drop": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 156464,
+    "src": "/rakit/motion/topping_almond_drop.webp?v=ingredients2"
+  },
+  "topping_almond_drop_tiramisu": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 43152,
+    "src": "/rakit/motion/topping_almond_drop_tiramisu.webp?v=ingredients2"
+  },
+  "topping_keju_drop": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 257050,
+    "src": "/rakit/motion/topping_keju_drop.webp?v=ingredients2"
+  },
+  "topping_keju_drop_tiramisu": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 157208,
+    "src": "/rakit/motion/topping_keju_drop_tiramisu.webp?v=ingredients2"
+  },
+  "topping_oreo_drop": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 74080,
+    "src": "/rakit/motion/topping_oreo_drop.webp?v=ingredients2"
+  },
+  "topping_oreo_drop_tiramisu": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 56188,
+    "src": "/rakit/motion/topping_oreo_drop_tiramisu.webp?v=ingredients2"
+  },
+  "topping_scrumble_greentea_drop": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 110788,
+    "src": "/rakit/motion/topping_scrumble_greentea_drop.webp?v=ingredients2"
+  },
+  "topping_scrumble_greentea_drop_tiramisu": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 110310,
+    "src": "/rakit/motion/topping_scrumble_greentea_drop_tiramisu.webp?v=ingredients2"
+  },
+  "topping_scrumble_redvelvet_drop": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 89444,
+    "src": "/rakit/motion/topping_scrumble_redvelvet_drop.webp?v=ingredients2"
+  },
+  "topping_scrumble_redvelvet_drop_tiramisu": {
+    "frames": 67,
+    "duration": 2233,
+    "bytes": 65446,
+    "src": "/rakit/motion/topping_scrumble_redvelvet_drop_tiramisu.webp?v=ingredients2"
+  }
+}

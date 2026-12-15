@@ -1,0 +1,114 @@
+.customer-shell{min-height:100vh;background:#faf0d7;--accent:#4d6144;--paper:#fffdf8;--line:#e1dfd1}
+.customer-shell .site-header{max-width:412px;padding:36px 23px 12px;border:0;min-height:87px;gap:12px}
+.customer-shell .brand{display:block;line-height:0;flex-shrink:0}.customer-shell .brand img{width:170px;height:auto}
+.customer-shell .header-socials{display:flex;gap:10px;align-items:center;margin-left:auto}
+.customer-shell .header-socials a,.customer-shell .header-socials button{display:grid;place-items:center;width:36px;height:44px;min-height:44px;padding:5px;border:0;background:transparent;border-radius:8px;color:var(--ink)}
+.customer-shell .header-socials img{width:24px;height:24px}.customer-shell .header-socials button:disabled{opacity:.55}
+.customer-shell .page.customer{width:calc(100% - 24px);max-width:388px;margin:10px auto 42px}
+.customer-shell .hero{padding-top:22px}.customer-shell .hero .pancake{display:block;width:310px;max-width:90%;height:225px;object-fit:contain;margin:0 auto 12px}
+.customer-shell .hero>p{max-width:354px;font-size:16px;line-height:1.6;margin-bottom:24px}
+.customer-shell .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:none}
+.customer-shell .po-card{padding:22px;margin-bottom:26px}.customer-shell .po-card h2{font-size:21px;margin:12px 0 10px}.customer-shell .po-card .row{font-size:14px}.customer-shell .po-card p{font-size:14px}.customer-shell .po-card small{font-size:13px}.customer-shell .badge{padding:5px 11px}.customer-shell .badge.available{background:#eeeee3;color:#35382d;border-color:#e1dfd1}
+.customer-shell .home-menu .menu-card{padding:8px 16px;min-height:63px;margin-bottom:9px;gap:14px}.customer-shell .menu-card h3{font-size:18px;margin-bottom:3px}.customer-shell .menu-number{font-size:28px;color:#8c966d}.customer-shell .menu-card strong{font-size:16px}.customer-shell .menu-card .muted{font-size:12px}
+.customer-shell button,.customer-shell .button{background:#d1ba98;color:#38372e;border-color:transparent;border-radius:12px;font-weight:600}
+.customer-shell .secondary{background:#eeeee3;color:var(--ink);border-color:var(--line)}.customer-shell .text-button{background:transparent;color:#4d6144}
+.customer-shell .order-cta,.customer-shell .reminder-cta{display:flex;width:min(100%,278px);margin:27px auto 0;min-height:49px}
+.customer-shell .order-cta span{font-size:23px;margin-left:4px}.customer-shell .po-closed{text-align:center}.customer-shell .po-closed h2{font-size:48px;margin:8px 0 14px}.customer-shell .po-closed p{font-size:14px}
+.customer-shell .delivery-info{padding:24px 8px 0}.customer-shell .reviews-section{margin:28px 0}.customer-shell .reviews-section h2{font-size:26px}.customer-shell .review-card{padding:20px}.customer-shell .review-card blockquote{font-size:14px}.customer-shell .review-stars{font-size:16px}
+.customer-shell .progress{max-width:280px;margin:8px auto 0;padding:0 0 16px;gap:12px;font-size:10px;min-height:33px}
+.customer-shell .checkout-heading{font-family:'Segoe UI',system-ui,sans-serif;font-size:39px;line-height:46px;letter-spacing:-1.5px;font-weight:900;margin:20px 12px 16px}
+.customer-shell .address-heading{font-size:34px;letter-spacing:-1.2px;margin:40px 0 26px}.customer-shell .shipping-cart{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.customer-shell .shipping-cart .summary{border:0;margin:0;padding:0}.customer-shell .shipping-cart .summary>small{display:none}.customer-shell .shipping-cart>.text-button{margin-top:12px;padding-inline:0}
+.customer-shell .summary{font-size:14px}.customer-shell .summary p{font-size:13px;margin-bottom:8px}.customer-shell .field{font-size:14px;margin:18px 0}.customer-shell .field input,.customer-shell .field textarea,.customer-shell .field select{background:#fffdf8;border-color:#c8cbbc}
+.customer-shell .customer-pay>.summary{margin:28px 0 20px;padding:0 12px 20px;border-top:0}.customer-shell .customer-pay>.notice{margin:20px 0}.customer-shell .tabs{gap:8px}.customer-shell .tabs .selected{background:#4d6144;color:white}.customer-shell .payment-details{padding:22px}
+.customer-shell .customer-done .confirmation-icon{width:106px;height:106px;margin:44px auto 38px;border:10px solid #0db45c;background:transparent;color:#0db45c;font-size:65px;font-weight:700;line-height:1}
+.customer-shell .customer-done>h1{text-align:center;font-size:44px;line-height:1.3;letter-spacing:-1.5px}.customer-shell .customer-done>.badge{display:table;margin:18px auto}.customer-shell .customer-done>.card{margin-top:22px}.customer-shell .order-code{font-size:46px;overflow-wrap:anywhere}
+.customer-shell .site-footer{max-width:412px;border-color:#e1dfd1;font-size:11px;padding:20px 23px;align-items:baseline}
+@media(max-width:374px){.customer-shell .site-header{padding:26px 18px 10px}.customer-shell .brand img{width:154px}.customer-shell .header-socials{gap:4px}.customer-shell .checkout-heading{font-size:35px}.customer-shell .menu-card strong{font-size:14px}.customer-shell .home-menu .menu-card{gap:10px;padding-inline:12px}.customer-shell .hero .pancake{height:210px}.customer-shell .customer-done>h1{font-size:38px}}
+
+.customer-shell .checkout-title{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:20px 12px 16px}.customer-shell .checkout-title .checkout-heading{margin:0}.customer-shell .add-package{padding:0;min-width:44px;min-height:44px;font-size:32px;line-height:1;background:transparent;color:#15150f}.customer-shell .shipping-cart{margin-bottom:14px}.customer-shell .shipping-cart h3{font-family:'Fraunces',Georgia,serif;font-size:20px;margin:0 0 10px}.customer-shell .cake-combination{border:1px solid #e1dfd1;background:white;border-radius:8px;font-family:Georgia,serif;line-height:1.5;color:#513b56;padding:1px 5px;font-size:15px;margin-bottom:6px}.customer-shell .shipping-cart .row{margin-top:22px}.customer-shell .shipping-cart .secondary{min-height:44px;min-width:104px;font-size:14px;padding:8px 16px}.customer-shell .shipping-cart .text-button{font-size:12px;min-height:44px;padding:8px 12px}
+
+.customer-shell .customer-home .hero .pancake{height:210px}.customer-shell .po-card progress{display:block;margin:8px 0 9px}.customer-shell .customer>.order-cta,.customer-shell .customer>.reminder-cta{width:min(100%,278px);margin:27px auto 0}.customer-shell .checkout-heading{font-family:'Segoe UI Black','Segoe UI',Arial,sans-serif}.customer-shell .add-package>span{display:grid;place-items:center;width:24px;height:24px;border:2px solid currentColor;border-radius:50%;font-family:Arial,sans-serif;font-size:23px;font-weight:400;line-height:1}
+.customer-shell .cake-assembly .cake-title,.customer-shell .cake-assembly .cake-bars,.customer-shell .cake-assembly>h1{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.customer-shell .cake-assembly .cake-packages{margin:0 auto 10px;padding:0;max-width:312px;background:#fffaf1}.customer-shell .cake-assembly .cake-packages button{min-height:44px;padding:4px 12px;font-size:21px}.customer-shell .cake-assembly .cake-packages button[aria-pressed=true]{border-color:transparent;background:transparent;box-shadow:none;font-weight:700}.customer-shell .cake-assembly .cake-packages small{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.customer-shell .cake-selection-card{max-width:240px;display:block;margin:14px auto 0;text-align:center;font-family:'Fraunces',Georgia,serif}.customer-shell .cake-selection-card p{text-align:center;font-size:16px;margin-top:6px}.customer-shell .cake-selection-card strong{font-size:16px;font-weight:500}.customer-shell .cake-selection-card strong span{display:inline}
+
+/* Keep the translucent surface behind the opaque logo and links. */
+.customer-shell .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  isolation: isolate;
+  padding-block: 12px;
+  min-height: 72px;
+}
+.customer-shell .site-header::before {
+  content: "";
+  position: absolute;
+  inset: 5px 7px;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 24px;
+}
+.customer-shell .site-header::before,
+.customer-shell .cake-assembly .cake-selection-card {
+  border: 1px solid rgb(174 140 92 / 32%);
+  background: rgb(255 247 230 / 42%);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 2px 6px rgb(92 62 26 / 7%);
+}
+
+.customer-shell .cake-assembly .cake-packages {background:#fffbf2;padding:2px;max-width:312px}
+.customer-shell .cake-assembly .cake-packages button {font:500 15px/1.2 'Fraunces',Georgia,serif;min-height:40px;transition:background-color .15s,transform .12s}
+.customer-shell .cake-assembly .cake-packages button[aria-pressed=true] {background:#e8d6b8;color:#35382d;border:1px solid #b99a70;font-weight:700}
+.customer-shell .cake-assembly .cake-packages button:active {transform:scale(.96)}
+.cake-numbers {display:flex;justify-content:center;margin-top:6px}
+.customer-shell .cake-numbers button {background:transparent;color:#655c50;min-width:44px;min-height:44px;padding:0}
+.customer-shell .cake-numbers button[aria-pressed=true] {color:#35382d;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.customer-shell .cake-assembly .cake-selection-card {margin-top:0}
+.customer-shell .cake-builder .cake-nav {width:min(100%,306px);margin:14px auto;gap:14px}
+.customer-shell .cake-builder .cake-nav>button {background:#d2b998;color:#403a33;border:0;border-radius:12px;min-height:49px;font:600 16px/1.25 'DM Sans',sans-serif;padding:8px 12px}
+.customer-shell .cake-builder .cake-nav>.builder-back {flex:0 0 47px;padding:0}
+.customer-shell .cake-builder .cake-nav img {width:24px;height:24px}
+
+.customer-shell .order-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  width: min(100%, 306px);
+  margin: 16px auto;
+}
+.customer-shell .order-actions > button,
+.customer-shell .customer > .receipt-action {
+  min-height: 49px;
+  border: 0;
+  border-radius: 12px;
+  background: #d2b998;
+  color: #403a33;
+  font: 600 16px/1.25 'DM Sans', sans-serif;
+  padding: 8px 12px;
+}
+.customer-shell .order-actions > .step-back { flex: 0 0 47px; padding: 0; }
+.customer-shell .order-actions > button:not(.step-back) { flex: 1; }
+.customer-shell .order-actions img,
+.customer-shell .order-actions svg { width: 24px; height: 24px; flex-shrink: 0; }
+.customer-shell .customer > .receipt-action { display: flex; width: min(100%,245px); margin: 18px auto; }
+
+.payment-spinner{width:54px;height:54px;margin:40px auto 24px;border:5px solid #e8d7bc;border-top-color:#82653e;border-radius:50%;animation:payment-wait 1s linear infinite}
+@keyframes payment-wait{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.payment-spinner{animation:none}}
+.cake-stage-couple .cake-front{pointer-events:none}
+
+.customer-shell .po-closed h2 { font-size:clamp(2rem,7vw,2.65rem); margin:0 0 12px; }
+.customer-shell .closed-actions { display:grid; justify-items:center; gap:6px; margin:20px auto 0; }
+.customer-shell .opening-bell { padding:12px 20px; min-height:48px; display:inline-flex; align-items:center; gap:10px; }
+.customer-shell .opening-bell[aria-pressed=true] { background:#e1e9d7; color:#344735; }
+.customer-shell .closed-actions .contact-link { margin:0; display:inline-flex; align-items:center; min-height:44px; }
+
+.customer-shell {
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  align-items:start;
+  min-height:100dvh;
+}
+.customer-shell > .site-header, .customer-shell > .site-footer { width:100%; }
+.customer-shell > .site-footer { margin-block:0; }

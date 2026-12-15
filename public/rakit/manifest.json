@@ -1,0 +1,758 @@
+{
+  "version": 1,
+  "basePath": "/rakit/",
+  "format": "webp",
+  "mode": "css-still",
+  "layerExtraction": false,
+  "cakeCanvas": [
+    512,
+    512
+  ],
+  "iconCanvas": [
+    128,
+    128
+  ],
+  "canvas": {
+    "width": 512,
+    "height": 512
+  },
+  "normalization": {
+    "referenceSourceCanvas": [
+      1264,
+      1264
+    ],
+    "sharedCrop": [
+      75,
+      66,
+      1188,
+      1179
+    ],
+    "colorPolicy": "50% pull toward nearest relevant swatch only within sRGB distance 48; preserve shading/outliers"
+  },
+  "assets": {
+    "cake_plain": {
+      "src": "/rakit/cake_plain.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 17570,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_plain.jpg",
+      "bbox": [
+        24,
+        88,
+        489,
+        432
+      ]
+    },
+    "cake_dark": {
+      "src": "/rakit/cake_dark.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 19134,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_dark.png",
+      "bbox": [
+        24,
+        85,
+        489,
+        433
+      ]
+    },
+    "cake_dark_almond": {
+      "src": "/rakit/cake_dark_almond.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 22216,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_dark_almond.png",
+      "bbox": [
+        23,
+        83,
+        489,
+        433
+      ]
+    },
+    "cake_dark_scrumble_redvelvet": {
+      "src": "/rakit/cake_dark_scrumble_redvelvet.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 23234,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_dark_scrumble_redvelvet.png",
+      "bbox": [
+        23,
+        85,
+        489,
+        433
+      ]
+    },
+    "cake_dark_scrumble_greentea": {
+      "src": "/rakit/cake_dark_scrumble_greentea.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 23972,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_dark_scrumble_greentea.png",
+      "bbox": [
+        23,
+        84,
+        489,
+        434
+      ]
+    },
+    "cake_dark_oreo": {
+      "src": "/rakit/cake_dark_oreo.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 23058,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_dark_oreo.png",
+      "bbox": [
+        23,
+        82,
+        489,
+        433
+      ]
+    },
+    "cake_dark_keju": {
+      "src": "/rakit/cake_dark_keju.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 26534,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_dark_keju.png",
+      "bbox": [
+        23,
+        81,
+        489,
+        433
+      ]
+    },
+    "cake_tiramisu": {
+      "src": "/rakit/cake_tiramisu.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 19806,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_tiramisu.png",
+      "bbox": [
+        23,
+        83,
+        489,
+        433
+      ]
+    },
+    "cake_tiramisu_almond": {
+      "src": "/rakit/cake_tiramisu_almond.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 21578,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_tiramisu_almond.png",
+      "bbox": [
+        23,
+        78,
+        489,
+        434
+      ]
+    },
+    "cake_tiramisu_scrumble_redvelvet": {
+      "src": "/rakit/cake_tiramisu_scrumble_redvelvet.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 23788,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_tiramisu_scrumble_redvelvet.png",
+      "bbox": [
+        23,
+        83,
+        489,
+        434
+      ]
+    },
+    "cake_tiramisu_scrumble_greentea": {
+      "src": "/rakit/cake_tiramisu_scrumble_greentea.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 23918,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_tiramisu_scrumble_greentea.png",
+      "bbox": [
+        23,
+        83,
+        489,
+        434
+      ]
+    },
+    "cake_tiramisu_oreo": {
+      "src": "/rakit/cake_tiramisu_oreo.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 24668,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_tiramisu_oreo.png",
+      "bbox": [
+        23,
+        82,
+        489,
+        434
+      ]
+    },
+    "cake_tiramisu_keju": {
+      "src": "/rakit/cake_tiramisu_keju.webp",
+      "width": 512,
+      "height": 512,
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 23118,
+      "transparent": true,
+      "kind": "cake",
+      "layers": false,
+      "source": "cake_tiramisu_keju.png",
+      "bbox": [
+        23,
+        79,
+        489,
+        434
+      ]
+    },
+    "ico_frame": {
+      "src": "/rakit/ico_frame.webp",
+      "width": 128,
+      "height": 128,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 4806,
+      "transparent": true,
+      "kind": "icon",
+      "layers": false,
+      "source": "ico_frame.png",
+      "bbox": [
+        6,
+        6,
+        121,
+        122
+      ]
+    },
+    "ico_glaze_dark": {
+      "src": "/rakit/ico_glaze_dark.webp",
+      "width": 128,
+      "height": 128,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 2414,
+      "transparent": true,
+      "kind": "icon",
+      "layers": false,
+      "source": "ico_glaze_dark.png",
+      "bbox": [
+        26,
+        26,
+        102,
+        102
+      ]
+    },
+    "ico_glaze_tiramisu": {
+      "src": "/rakit/ico_glaze_tiramisu.webp",
+      "width": 128,
+      "height": 128,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 2786,
+      "transparent": true,
+      "kind": "icon",
+      "layers": false,
+      "source": "ico_glaze_tiramisu.png",
+      "bbox": [
+        26,
+        26,
+        102,
+        101
+      ]
+    },
+    "ico_topping_almond": {
+      "src": "/rakit/ico_topping_almond.webp",
+      "width": 128,
+      "height": 128,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 2864,
+      "transparent": true,
+      "kind": "icon",
+      "layers": false,
+      "source": "ico_topping_almond.png",
+      "bbox": [
+        26,
+        36,
+        102,
+        91
+      ]
+    },
+    "ico_topping_scrumble_redvelvet": {
+      "src": "/rakit/ico_topping_scrumble_redvelvet.webp",
+      "width": 128,
+      "height": 128,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 3444,
+      "transparent": true,
+      "kind": "icon",
+      "layers": false,
+      "source": "ico_topping_scrumble_redvelvet.png",
+      "bbox": [
+        26,
+        34,
+        102,
+        93
+      ]
+    },
+    "ico_topping_scrumble_greentea": {
+      "src": "/rakit/ico_topping_scrumble_greentea.webp",
+      "width": 128,
+      "height": 128,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 3408,
+      "transparent": true,
+      "kind": "icon",
+      "layers": false,
+      "source": "ico_topping_scrumble_greentea.png",
+      "bbox": [
+        26,
+        34,
+        102,
+        93
+      ]
+    },
+    "ico_topping_oreo": {
+      "src": "/rakit/ico_topping_oreo.webp",
+      "width": 128,
+      "height": 128,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 3352,
+      "transparent": true,
+      "kind": "icon",
+      "layers": false,
+      "source": "ico_topping_oreo.png",
+      "bbox": [
+        26,
+        26,
+        102,
+        102
+      ]
+    },
+    "ico_topping_keju": {
+      "src": "/rakit/ico_topping_keju.webp",
+      "width": 128,
+      "height": 128,
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "bytes": 3362,
+      "transparent": true,
+      "kind": "icon",
+      "layers": false,
+      "source": "ico_topping_keju.png",
+      "bbox": [
+        26,
+        35,
+        102,
+        93
+      ]
+    }
+  },
+  "animations": {
+    "glaze_dark_pour": {
+      "mode": "css-still",
+      "src": "/rakit/cake_dark.webp",
+      "startAsset": "cake_plain",
+      "endAsset": "cake_dark",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "wipe-down",
+      "static": "/rakit/cake_dark.webp"
+    },
+    "glaze_tiramisu_pour": {
+      "mode": "css-still",
+      "src": "/rakit/cake_tiramisu.webp",
+      "startAsset": "cake_plain",
+      "endAsset": "cake_tiramisu",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "wipe-down",
+      "static": "/rakit/cake_tiramisu.webp"
+    },
+    "topping_almond_drop": {
+      "mode": "css-still",
+      "src": "/rakit/cake_dark_almond.webp",
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_almond",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_dark_almond.webp"
+    },
+    "topping_scrumble_redvelvet_drop": {
+      "mode": "css-still",
+      "src": "/rakit/cake_dark_scrumble_redvelvet.webp",
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_scrumble_redvelvet",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_dark_scrumble_redvelvet.webp"
+    },
+    "topping_scrumble_greentea_drop": {
+      "mode": "css-still",
+      "src": "/rakit/cake_dark_scrumble_greentea.webp",
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_scrumble_greentea",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_dark_scrumble_greentea.webp"
+    },
+    "topping_oreo_drop": {
+      "mode": "css-still",
+      "src": "/rakit/cake_dark_oreo.webp",
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_oreo",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_dark_oreo.webp"
+    },
+    "topping_keju_drop": {
+      "mode": "css-still",
+      "src": "/rakit/cake_dark_keju.webp",
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_keju",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_dark_keju.webp"
+    },
+    "topping_almond_drop_tiramisu": {
+      "mode": "css-still",
+      "src": "/rakit/cake_tiramisu_almond.webp",
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_almond",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_tiramisu_almond.webp"
+    },
+    "topping_scrumble_redvelvet_drop_tiramisu": {
+      "mode": "css-still",
+      "src": "/rakit/cake_tiramisu_scrumble_redvelvet.webp",
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_scrumble_redvelvet",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_tiramisu_scrumble_redvelvet.webp"
+    },
+    "topping_scrumble_greentea_drop_tiramisu": {
+      "mode": "css-still",
+      "src": "/rakit/cake_tiramisu_scrumble_greentea.webp",
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_scrumble_greentea",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_tiramisu_scrumble_greentea.webp"
+    },
+    "topping_oreo_drop_tiramisu": {
+      "mode": "css-still",
+      "src": "/rakit/cake_tiramisu_oreo.webp",
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_oreo",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_tiramisu_oreo.webp"
+    },
+    "topping_keju_drop_tiramisu": {
+      "mode": "css-still",
+      "src": "/rakit/cake_tiramisu_keju.webp",
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_keju",
+      "frameWidth": 512,
+      "frameHeight": 512,
+      "offset": [
+        0,
+        0
+      ],
+      "fps": 0,
+      "frameCount": 1,
+      "layers": false,
+      "suggestedEffect": "drop-bounce",
+      "static": "/rakit/cake_tiramisu_keju.webp"
+    }
+  },
+  "loading": {
+    "strategy": "lazy",
+    "preload": [
+      "cake_plain"
+    ],
+    "combinations": "Load only current/next cake selections; do not eagerly preload all combinations."
+  },
+  "notes": [
+    "All cake assets are COMPLETE compositions, not additive glaze/topping layers.",
+    "Use still images and CSS transitions; no video shipped.",
+    "prefers-reduced-motion must display the final still without animation.",
+    "Icon frame is filled green in the source; content is centered inside it."
+  ],
+  "missing": []
+}

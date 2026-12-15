@@ -1,0 +1,97 @@
+.cake-builder{--cake-ink:#35382d;--cake-tan:#d0b792;color:var(--cake-ink);margin:0 0 28px;min-width:0}
+.cake-builder .cake-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0 4px}
+.cake-builder .cake-title .eyebrow{margin:0;font-size:10px;color:#656455;letter-spacing:.04em}
+.cake-builder .cake-step{font-size:11px;color:#656455;white-space:nowrap}
+.cake-builder .cake-bars{display:flex;gap:5px;margin:7px 0}
+.cake-builder .cake-bars i{flex:1;height:2px;border-radius:2px;background:#e9dfcd}
+.cake-builder .cake-bars i.on{background:var(--cake-tan)}
+.cake-builder.cake-assembly h1{font-family:inherit;font-size:12px;font-weight:600;letter-spacing:0;margin:6px 0 10px;color:#656455}
+.cake-builder.cake-review h1{font-family:'Segoe UI Black','Segoe UI',sans-serif;font-size:39px;font-weight:900;letter-spacing:-1.5px;line-height:1.15;margin:16px 0 24px;color:var(--cake-ink)}
+.cake-builder .cake-packages{display:flex;gap:4px;max-width:330px;margin:0 auto 14px;padding:4px;border-radius:999px;background:#eee4d3;border:1px solid #d9c9ad}
+.cake-builder .cake-packages button{flex:1;min-width:0;min-height:48px;padding:6px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:8px;row-gap:0;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--cake-ink);font-family:Georgia,'Times New Roman',serif;font-size:21px;font-weight:400;line-height:1.2;overflow-wrap:anywhere;box-shadow:none}
+.cake-builder .cake-packages button small{font-family:'Segoe UI',sans-serif;font-size:10px;white-space:nowrap;color:#626052}
+.cake-builder .cake-packages button[aria-pressed=true]{background:#fffaf1;border-color:#d0b792;box-shadow:0 2px 4px #78634214}
+.cake-builder .cake-stage{position:relative;isolation:isolate;overflow:hidden;width:100%;height:auto;aspect-ratio:389/536;border:0;border-radius:20px;background:#f3e3df url('/figma/bakery-stage.svg') center/100% 100% no-repeat;touch-action:pan-y}
+/* Coordinates follow the cake rectangle in the original 389 × 536 export. */
+.cake-builder .cake-front{position:absolute;z-index:2;left:11.3%;top:33.2%;width:73.8%;height:50.4%;border-radius:18px;animation:cake-arrive .3s ease-out}
+.cake-builder .cake-front>div{width:100%;height:100%}
+.cake-builder .cake-front .cake-art{width:100%;height:100%;aspect-ratio:auto}
+.cake-builder .cake-back{position:absolute;z-index:1;left:7%;top:26%;width:57%;height:41.4%;filter:blur(2.2px);opacity:.72;background:transparent;border:0;box-shadow:none;padding:0;border-radius:18px;min-height:44px}
+.cake-builder .cake-back .cake-art{width:100%;height:100%;aspect-ratio:auto}
+.cake-builder .cake-art{width:100%;aspect-ratio:1;position:relative}
+.cake-builder .cake-art img,.cake-builder .cake-art svg{display:block;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none}
+.cake-builder .cake-art .cake-previous{position:absolute;inset:0}
+.cake-builder .cake-art .cake-final{position:relative}
+.cake-builder .cake-menu{position:absolute;z-index:4;inset:0;pointer-events:none}
+.cake-builder .cake-menu button{pointer-events:auto}
+.cake-builder .cake-menu-button{position:absolute;top:78%;width:23%;height:15%;min-height:44px;display:grid;place-items:center;background:transparent;color:var(--cake-ink);border:0;border-radius:14px;padding:0;box-shadow:none}
+.cake-builder .cake-menu-glaze{left:5%}
+.cake-builder .cake-menu-topping{right:5%}
+.cake-builder .cake-icon{display:grid;place-items:center;width:100%;height:100%;background:none;border:0;border-radius:0;box-shadow:none}
+.cake-builder .cake-icon img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.cake-builder .cake-icon>span{font-size:26px}
+.cake-builder .cake-menu-button:active .cake-icon{transform:rotate(8deg)}
+.cake-builder .cake-package-cycle{position:absolute;bottom:7%;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:6px 14px;border:1px solid #d9c9ad;background:#fffcf4e8;color:var(--cake-ink);border-radius:999px;font-size:11px;box-shadow:none;white-space:nowrap}
+.cake-builder .cake-package-cycle>span:first-child{font-size:20px}
+.cake-builder .cake-stage:has(.cake-dots) .cake-package-cycle{bottom:12%}
+.cake-builder .cake-dots{position:absolute;z-index:5;left:50%;bottom:1.5%;transform:translateX(-50%);display:flex;justify-content:center;gap:0;margin:0}
+.cake-builder .cake-dots button{display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:0;border-radius:50%;background:transparent;box-shadow:none;color:var(--cake-ink)}
+.cake-builder .cake-dots button:after{content:'';width:8px;height:8px;border-radius:50%;background:#fffcf4;border:1px solid #8b7e6e}
+.cake-builder .cake-dots button[aria-pressed=true]:after{background:#35382d;border-color:#35382d}
+.cake-builder .cake-selection-card{display:flex;align-items:center;gap:12px;justify-content:space-between;background:#fffdf8;border:1px solid #e8deca;border-radius:18px;padding:13px 16px;margin:12px 0 0;min-height:62px}
+.cake-builder .cake-selection-card strong{flex-shrink:0;font-size:13px;font-weight:700}
+.cake-builder .cake-selection-card strong span{display:block;font-size:10px;font-weight:400;color:#656455;margin-top:2px}
+.cake-builder .cake-selection-card p{margin:0;text-align:right;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.cake-builder .cake-hint{font-size:11px;text-align:center;color:#656455;line-height:1.5;margin:9px 3px}
+.cake-builder .cake-nav{display:flex;gap:10px;margin:14px 0 10px}
+.cake-builder .cake-nav>button{flex:1;min-width:0;min-height:48px;background:var(--cake-tan);color:var(--cake-ink);border:1px solid var(--cake-tan);border-radius:15px;padding:12px;font-size:14px;font-weight:700;box-shadow:none}
+.cake-builder .cake-nav>button.secondary,.cake-builder button.secondary{background:#fffcf4;border:1px solid #d9c9ad;color:var(--cake-ink);border-radius:15px;box-shadow:none}
+.cake-builder .cake-nav>button.secondary>span{margin-right:9px;font-size:20px;line-height:0}
+.cake-builder button:disabled{opacity:.5;cursor:not-allowed}
+.cake-builder button:not(:disabled){cursor:pointer}
+.cake-builder .cake-cart{background:#fffdf8;border:1px solid #e8deca;border-radius:18px;padding:18px;color:var(--cake-ink);box-shadow:none}
+.cake-builder .cake-cart h3{font-size:16px;margin:0 0 10px}
+.cake-builder .cake-cart p{font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.cake-builder .cake-cart .row{flex-wrap:wrap;gap:8px;margin-top:12px}
+.cake-builder .cake-cart button{font-size:12px;min-height:44px}
+.cake-builder .cake-total{margin-top:20px}
+.cake-builder .muted{color:#656455;font-size:12px;line-height:1.6}
+.cake-builder .notice{background:#fffcf4;color:var(--cake-ink);border:1px solid #e8deca;border-radius:14px;font-size:12px;line-height:1.6;padding:12px}
+.cake-builder .text-button{color:var(--cake-ink)}
+.cake-builder :focus-visible{outline:3px solid #766044;outline-offset:3px}
+.cake-builder .cake-front:focus-visible{outline-offset:-3px}
+.cake-builder .cake-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.cake-builder .motion-glaze{animation:glaze-reveal .55s ease-out}
+.cake-builder .motion-topping{animation:cake-fade .15s ease-out .25s backwards}
+.cake-builder .motion-crossfade{animation:cake-fade .25s ease-in}
+.cake-builder .cake-delay .motion-glaze,.cake-builder .cake-delay .motion-crossfade{animation-delay:.15s}
+.cake-builder .cake-art .cake-topping-drop{position:absolute;z-index:3;width:40%;height:32%;object-fit:contain;top:6%;left:30%;opacity:0;animation:ingredient-drop .45s cubic-bezier(.2,1.2,.6,1) forwards}
+.cake-builder .cake-delay .cake-topping-drop{animation-delay:.15s}
+@keyframes glaze-reveal{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+@keyframes cake-fade{from{opacity:.25}to{opacity:1}}
+@keyframes cake-arrive{from{opacity:.45;transform:translateX(18px)}to{opacity:1;transform:translateX(0)}}
+@keyframes ingredient-drop{0%{opacity:0;transform:translateY(-38px)}30%{opacity:1}70%{opacity:1;transform:translateY(3px)}100%{opacity:0;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.cake-builder *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Figma retains the original 1264px canvas. Local stills have a tighter crop:
+   restore that padding before placing them on the 389x536 stage. */
+.cake-builder .cake-art{transform:translateY(-.6%) scale(.872);transform-origin:50% 50%}
+
+.cake-builder .cake-art:has(.cake-film) { container-type:size; }
+.cake-builder .cake-film {
+  position:absolute;
+  width:min(100cqw,100cqh);
+  aspect-ratio:1;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  pointer-events:none;
+}
+.cake-builder .cake-film video {
+  position:absolute;
+  width:100%;
+  height:auto;
+  top:-18.75%;
+  left:0;
+}
+

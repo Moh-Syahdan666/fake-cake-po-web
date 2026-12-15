@@ -1,0 +1,50 @@
+{
+  "glaze_dark_pour": {
+    "src": "/rakit/motion/glaze_dark_pour.webm?ingredient=3",
+    "still": "/rakit/motion/cake_dark.webp?ingredient=3"
+  },
+  "glaze_tiramisu_pour": {
+    "src": "/rakit/motion/glaze_tiramisu_pour.webm?ingredient=3",
+    "still": "/rakit/motion/cake_tiramisu.webp?ingredient=3"
+  },
+  "topping_almond_drop": {
+    "src": "/rakit/motion/topping_almond_drop.webm?ingredient=3",
+    "still": "/rakit/motion/cake_dark_almond.webp?ingredient=3"
+  },
+  "topping_almond_drop_tiramisu": {
+    "src": "/rakit/motion/topping_almond_drop_tiramisu.webm?ingredient=3",
+    "still": "/rakit/motion/cake_tiramisu_almond.webp?ingredient=3"
+  },
+  "topping_keju_drop": {
+    "src": "/rakit/motion/topping_keju_drop.webm?ingredient=3",
+    "still": "/rakit/motion/cake_dark_keju.webp?ingredient=3"
+  },
+  "topping_keju_drop_tiramisu": {
+    "src": "/rakit/motion/topping_keju_drop_tiramisu.webm?ingredient=3",
+    "still": "/rakit/motion/cake_tiramisu_keju.webp?ingredient=3"
+  },
+  "topping_oreo_drop": {
+    "src": "/rakit/motion/topping_oreo_drop.webm?ingredient=3",
+    "still": "/rakit/motion/cake_dark_oreo.webp?ingredient=3"
+  },
+  "topping_oreo_drop_tiramisu": {
+    "src": "/rakit/motion/topping_oreo_drop_tiramisu.webm?ingredient=3",
+    "still": "/rakit/motion/cake_tiramisu_oreo.webp?ingredient=3"
+  },
+  "topping_scrumble_greentea_drop": {
+    "src": "/rakit/motion/topping_scrumble_greentea_drop.webm?ingredient=3",
+    "still": "/rakit/motion/cake_dark_scrumble_greentea.webp?ingredient=3"
+  },
+  "topping_scrumble_greentea_drop_tiramisu": {
+    "src": "/rakit/motion/topping_scrumble_greentea_drop_tiramisu.webm?ingredient=3",
+    "still": "/rakit/motion/cake_tiramisu_scrumble_greentea.webp?ingredient=3"
+  },
+  "topping_scrumble_redvelvet_drop": {
+    "src": "/rakit/motion/topping_scrumble_redvelvet_drop.webm?ingredient=3",
+    "still": "/rakit/motion/cake_dark_scrumble_redvelvet.webp?ingredient=3"
+  },
+  "topping_scrumble_redvelvet_drop_tiramisu": {
+    "src": "/rakit/motion/topping_scrumble_redvelvet_drop_tiramisu.webm?ingredient=3",
+    "still": "/rakit/motion/cake_tiramisu_scrumble_redvelvet.webp?ingredient=3"
+  }
+}

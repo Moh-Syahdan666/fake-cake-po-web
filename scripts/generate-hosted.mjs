@@ -1,0 +1,8 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import './generate-review-links.mjs';
+const source=await readFile(new URL('../supabase/schema.sql',import.meta.url),'utf8')+'\n'+await readFile(new URL('../supabase/reviews.sql',import.meta.url),'utf8')+'\n'+await readFile(new URL('../supabase/customer-reviews.sql',import.meta.url),'utf8')+'\n'+await readFile(new URL('../supabase/review-links.sql',import.meta.url),'utf8')+'\n'+await readFile(new URL('../supabase/rakit-cake.sql',import.meta.url),'utf8')+'\n'+await readFile(new URL('../supabase/ready-cake-supplies.sql',import.meta.url),'utf8');
+let sql=source.replaceAll('public.','cake_po.').replaceAll('schema public','schema cake_po').replaceAll('search_path = public','search_path = cake_po').replaceAll('payment-proofs','cake-po-payment-proofs').replaceAll('proofs_upload','cake_po_proofs_upload').replaceAll('proofs_admin_read','cake_po_proofs_admin_read').replaceAll('proofs_admin_delete','cake_po_proofs_admin_delete');
+const start=sql.indexOf('-- ---------------------------------------------------------------------');
+sql='-- Fake Cake PRD v2.1: additive installation in an existing project.\n-- Only cake_po objects and the dedicated cake-po-payment-proofs bucket/policies.\n-- Does not change public application objects, existing bucket policies or Auth users.\ncreate schema if not exists cake_po;\nrevoke create on schema cake_po from public, anon, authenticated;\n\n'+sql.slice(start);
+await writeFile(new URL('../supabase/hosted-schema.sql',import.meta.url),sql);
+console.log('Generated supabase/hosted-schema.sql (isolated cake_po schema).');

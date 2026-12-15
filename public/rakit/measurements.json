@@ -1,0 +1,1359 @@
+{
+  "sourceSha256": {
+    "cake_dark.png": "957a6f3e8aab9aa1992016f04af5e6575f809b73049d64e3b924481b19c7f4cf",
+    "cake_dark_almond.png": "4956882a82ddb055e3032d075f20aad0a8ad1dce6e0c70d0c647276f510badfb",
+    "cake_dark_keju.png": "54e1388ce64dd2bcfc0ab195fb1e2e5a67e30ab49a2caf3bbb3cb3a779db95ec",
+    "cake_dark_oreo.png": "3c9dd1e0de32d814d9ed3b95e41871c239f29418ba80a8641b71326dc36549c0",
+    "cake_dark_scrumble_greentea.png": "4d72fc54eaa958beb9e01cf6f1a9c2c9a582ef75a7dee2b81375dd20f19a1dc3",
+    "cake_dark_scrumble_redvelvet.png": "f61a54d5d3e3c8597993decc5663f1521698adf9c1f37930ad8d9f269a9e64b9",
+    "cake_plain.jpg": "0e0335cecc8aafdb4cd4efcf4fb532611e63a051137bed30d2a105a39909cc3d",
+    "cake_tiramisu.png": "33c2cb4a1b4094666bfeb30bcf0c0fdae78268b2fc9af2bd8b372dffc247712a",
+    "cake_tiramisu_almond.png": "3e88156ac80f51779f6ee5ef57fe6357ad5c569fc73c98de12bac42aa705d5ba",
+    "cake_tiramisu_keju.png": "27f6bce1366a34ca5fb817df126100545e318a14f7fd96a13d0c8f435488d121",
+    "cake_tiramisu_oreo.png": "8b4e5694f8abcaf869561f90d1136f5d10229f1a8122d2ee909ed1639650cc25",
+    "cake_tiramisu_scrumble_greentea.png": "af441c58e917c45cb607d5529dca8f9c48cdeea7a1da2ee820ed3fa93e7db860",
+    "cake_tiramisu_scrumble_redvelvet.png": "d039d3ac706f0a83aa3ccc9b41efa0da1bcbdb18cbf597e28182500214c9e56a",
+    "glaze_dark_pour.mp4": "6d86f6fe43cea1ba95a64cfaaa3d2ad548d5c5f7d3cbc88f8f4bdb0a44ac3ccf",
+    "glaze_tiramisu_pour.mp4": "66ca8513cc966b79b28eec04c6333f5fa9935fdaec94fe84ab0fb9362c4c154b",
+    "ico_frame.png": "53c040836220530ada728d89475ca2ba1b95805a45bfa5f8104ce892f23fa4af",
+    "ico_glaze_dark.png": "3345417cbcb95c0a6deaf10db77fdde711ddd5e886fcd6842c6752c0dfb27b6f",
+    "ico_glaze_tiramisu.png": "819eafaf0f8ab0a0ed51d2c313dff76e773c486b29c4bd0e0c7b78380b4738de",
+    "ico_topping_almond.png": "515374e50d192147a92b634d364cb5fdbd1e8ababcde3ef02133a6d79854a75c",
+    "ico_topping_keju.png": "55f5a6af9ce914a4b9ad67c8f6438052ba80b1cd4201a52f33369c2cf037e4f3",
+    "ico_topping_oreo.png": "35f4ecfd7c3db69491f804c0b5d37b9328b16b78b539d528467f990b52519221",
+    "ico_topping_scrumble_greentea.png": "924ebc27584ef48cdb1c327b11ba5bebc12acb029256bd2a0ca98165bc914a4f",
+    "ico_topping_scrumble_redvelvet.png": "ed63505995ebe84cda59a240e65a019eb4217ea332bd793dafee1355abb8ce67",
+    "topping_almond_drop.mp4": "d268793c1eaea0bff87cda31f80bb568664dee82a4550455accb07ed1d6827b7",
+    "topping_almond_drop_tiramisu.mp4": "41fd1b63948c8c91c0911e4509d7c8591ea2da96e16349d2eddcd5ebb9055a32",
+    "topping_keju_drop.mp4": "4dc1b0a992c32a015e4a4a441c84052b0f3f1f7ddb470759512a1431feb7d179",
+    "topping_keju_drop_tiramisu.mp4": "a37143b15d0eaa43821fbad43cb8f926d93ec0e389135a2218ae3f1175e23b25",
+    "topping_oreo_drop.mp4": "c1db10a7b4fa33ed3b167e7ad3584e7cd6ae918345588fc4e9ffe98a280a3da3",
+    "topping_oreo_drop_tiramisu.mp4": "f50dbe330fe0a546b928a592da15de394610ea491a1c3e1ef3f558fe8ac8ccb6",
+    "topping_scrumble_greentea_drop.mp4": "abc947173a042918aa45c1c674e160bac3d7d883cf61a23b2ac977fc9d9a0c0c",
+    "topping_scrumble_greentea_drop_tiramisu.mp4": "e67cbd0943bf8ab11a3fe1139fc856124882cb4a16fb7a408140d30008f7f89f",
+    "topping_scrumble_redvelvet_drop.mp4": "6627f197020972cc4dac4b517bb21e4b38357b41b446bdc50935c7ef215d4055",
+    "topping_scrumble_redvelvet_drop_tiramisu.mp4": "9f4c53b7300a60c1d4e73dc0de1e8373834097cdff83615a1451ccca68ac8c31"
+  },
+  "sourceImages": {
+    "cake_plain": {
+      "filename": "cake_plain.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 60914,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_dark": {
+      "filename": "cake_dark.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 979739,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_dark_almond": {
+      "filename": "cake_dark_almond.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 986692,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_dark_scrumble_redvelvet": {
+      "filename": "cake_dark_scrumble_redvelvet.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1016537,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_dark_scrumble_greentea": {
+      "filename": "cake_dark_scrumble_greentea.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1006015,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_dark_oreo": {
+      "filename": "cake_dark_oreo.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1360333,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_dark_keju": {
+      "filename": "cake_dark_keju.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1024765,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_tiramisu": {
+      "filename": "cake_tiramisu.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1205597,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_tiramisu_almond": {
+      "filename": "cake_tiramisu_almond.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1048841,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_tiramisu_scrumble_redvelvet": {
+      "filename": "cake_tiramisu_scrumble_redvelvet.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1054520,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_tiramisu_scrumble_greentea": {
+      "filename": "cake_tiramisu_scrumble_greentea.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1016903,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_tiramisu_oreo": {
+      "filename": "cake_tiramisu_oreo.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1008446,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "cake_tiramisu_keju": {
+      "filename": "cake_tiramisu_keju.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1038644,
+      "mode": "RGB",
+      "sourceHadAlpha": false
+    },
+    "ico_frame": {
+      "filename": "ico_frame.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 1067267,
+      "mode": "RGBA",
+      "sourceHadAlpha": true
+    },
+    "ico_glaze_dark": {
+      "filename": "ico_glaze_dark.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 550692,
+      "mode": "RGBA",
+      "sourceHadAlpha": true
+    },
+    "ico_glaze_tiramisu": {
+      "filename": "ico_glaze_tiramisu.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 538887,
+      "mode": "RGBA",
+      "sourceHadAlpha": true
+    },
+    "ico_topping_almond": {
+      "filename": "ico_topping_almond.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 646506,
+      "mode": "RGBA",
+      "sourceHadAlpha": true
+    },
+    "ico_topping_scrumble_redvelvet": {
+      "filename": "ico_topping_scrumble_redvelvet.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 994474,
+      "mode": "RGBA",
+      "sourceHadAlpha": true
+    },
+    "ico_topping_scrumble_greentea": {
+      "filename": "ico_topping_scrumble_greentea.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 721105,
+      "mode": "RGBA",
+      "sourceHadAlpha": true
+    },
+    "ico_topping_oreo": {
+      "filename": "ico_topping_oreo.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 692217,
+      "mode": "RGBA",
+      "sourceHadAlpha": true
+    },
+    "ico_topping_keju": {
+      "filename": "ico_topping_keju.png",
+      "width": 1264,
+      "height": 1264,
+      "bytes": 739899,
+      "mode": "RGBA",
+      "sourceHadAlpha": true
+    }
+  },
+  "sourceGeometry1264": {
+    "cake_plain": {
+      "bbox": [
+        128,
+        259,
+        1137,
+        1005
+      ],
+      "center": [
+        632.5,
+        632.0
+      ]
+    },
+    "cake_dark": {
+      "bbox": [
+        127,
+        251,
+        1137,
+        1006
+      ],
+      "center": [
+        632.0,
+        628.5
+      ]
+    },
+    "cake_dark_almond": {
+      "bbox": [
+        126,
+        246,
+        1138,
+        1007
+      ],
+      "center": [
+        632.0,
+        626.5
+      ]
+    },
+    "cake_dark_scrumble_redvelvet": {
+      "bbox": [
+        126,
+        251,
+        1138,
+        1007
+      ],
+      "center": [
+        632.0,
+        629.0
+      ]
+    },
+    "cake_dark_scrumble_greentea": {
+      "bbox": [
+        126,
+        250,
+        1138,
+        1008
+      ],
+      "center": [
+        632.0,
+        629.0
+      ]
+    },
+    "cake_dark_oreo": {
+      "bbox": [
+        126,
+        246,
+        1138,
+        1007
+      ],
+      "center": [
+        632.0,
+        626.5
+      ]
+    },
+    "cake_dark_keju": {
+      "bbox": [
+        126,
+        243,
+        1138,
+        1007
+      ],
+      "center": [
+        632.0,
+        625.0
+      ]
+    },
+    "cake_tiramisu": {
+      "bbox": [
+        126,
+        248,
+        1138,
+        1008
+      ],
+      "center": [
+        632.0,
+        628.0
+      ]
+    },
+    "cake_tiramisu_almond": {
+      "bbox": [
+        126,
+        237,
+        1138,
+        1008
+      ],
+      "center": [
+        632.0,
+        622.5
+      ]
+    },
+    "cake_tiramisu_scrumble_redvelvet": {
+      "bbox": [
+        126,
+        247,
+        1138,
+        1008
+      ],
+      "center": [
+        632.0,
+        627.5
+      ]
+    },
+    "cake_tiramisu_scrumble_greentea": {
+      "bbox": [
+        126,
+        246,
+        1138,
+        1008
+      ],
+      "center": [
+        632.0,
+        627.0
+      ]
+    },
+    "cake_tiramisu_oreo": {
+      "bbox": [
+        126,
+        245,
+        1138,
+        1008
+      ],
+      "center": [
+        632.0,
+        626.5
+      ]
+    },
+    "cake_tiramisu_keju": {
+      "bbox": [
+        125,
+        237,
+        1138,
+        1008
+      ],
+      "center": [
+        631.5,
+        622.5
+      ]
+    },
+    "ico_frame": {
+      "bbox": [
+        68,
+        52,
+        1194,
+        1187
+      ],
+      "center": [
+        631.0,
+        619.5
+      ]
+    },
+    "ico_glaze_dark": {
+      "bbox": [
+        168,
+        187,
+        1096,
+        1114
+      ],
+      "center": [
+        632.0,
+        650.5
+      ]
+    },
+    "ico_glaze_tiramisu": {
+      "bbox": [
+        175,
+        194,
+        1089,
+        1096
+      ],
+      "center": [
+        632.0,
+        645.0
+      ]
+    },
+    "ico_topping_almond": {
+      "bbox": [
+        93,
+        238,
+        1179,
+        1021
+      ],
+      "center": [
+        636.0,
+        629.5
+      ]
+    },
+    "ico_topping_scrumble_redvelvet": {
+      "bbox": [
+        72,
+        199,
+        1182,
+        1065
+      ],
+      "center": [
+        627.0,
+        632.0
+      ]
+    },
+    "ico_topping_scrumble_greentea": {
+      "bbox": [
+        113,
+        227,
+        1151,
+        1036
+      ],
+      "center": [
+        632.0,
+        631.5
+      ]
+    },
+    "ico_topping_oreo": {
+      "bbox": [
+        195,
+        182,
+        1093,
+        1082
+      ],
+      "center": [
+        644.0,
+        632.0
+      ]
+    },
+    "ico_topping_keju": {
+      "bbox": [
+        89,
+        218,
+        1175,
+        1043
+      ],
+      "center": [
+        632.0,
+        630.5
+      ]
+    }
+  },
+  "palette": {
+    "cake_plain": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 5.18,
+      "meanAfter": 2.67,
+      "p95Before": 19.7,
+      "p95After": 9.85,
+      "correctedPixels": 116706,
+      "opaquePixels": 116706,
+      "outside48BeforePercent": 0.0
+    },
+    "cake_dark": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 12.21,
+      "meanAfter": 6.26,
+      "p95Before": 24.49,
+      "p95After": 12.57,
+      "correctedPixels": 118577,
+      "opaquePixels": 118900,
+      "outside48BeforePercent": 0.27
+    },
+    "cake_dark_almond": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 13.22,
+      "meanAfter": 6.6,
+      "p95Before": 26.19,
+      "p95After": 13.45,
+      "correctedPixels": 119759,
+      "opaquePixels": 119762,
+      "outside48BeforePercent": 0.0
+    },
+    "cake_dark_scrumble_redvelvet": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 13.82,
+      "meanAfter": 6.98,
+      "p95Before": 27.17,
+      "p95After": 13.78,
+      "correctedPixels": 118920,
+      "opaquePixels": 119220,
+      "outside48BeforePercent": 0.25
+    },
+    "cake_dark_scrumble_greentea": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 14.92,
+      "meanAfter": 7.59,
+      "p95Before": 29.14,
+      "p95After": 14.7,
+      "correctedPixels": 118870,
+      "opaquePixels": 119490,
+      "outside48BeforePercent": 0.52
+    },
+    "cake_dark_oreo": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 11.35,
+      "meanAfter": 5.99,
+      "p95Before": 24.12,
+      "p95After": 12.08,
+      "correctedPixels": 118625,
+      "opaquePixels": 119317,
+      "outside48BeforePercent": 0.58
+    },
+    "cake_dark_keju": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 13.37,
+      "meanAfter": 6.91,
+      "p95Before": 25.69,
+      "p95After": 13.0,
+      "correctedPixels": 118819,
+      "opaquePixels": 119732,
+      "outside48BeforePercent": 0.76
+    },
+    "cake_tiramisu": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 10.65,
+      "meanAfter": 5.25,
+      "p95Before": 30.1,
+      "p95After": 15.03,
+      "correctedPixels": 119623,
+      "opaquePixels": 119624,
+      "outside48BeforePercent": 0.0
+    },
+    "cake_tiramisu_almond": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 12.61,
+      "meanAfter": 6.28,
+      "p95Before": 26.78,
+      "p95After": 13.49,
+      "correctedPixels": 120741,
+      "opaquePixels": 120741,
+      "outside48BeforePercent": 0.0
+    },
+    "cake_tiramisu_scrumble_redvelvet": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 13.14,
+      "meanAfter": 6.67,
+      "p95Before": 29.9,
+      "p95After": 14.53,
+      "correctedPixels": 118990,
+      "opaquePixels": 119758,
+      "outside48BeforePercent": 0.64
+    },
+    "cake_tiramisu_scrumble_greentea": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 14.36,
+      "meanAfter": 7.32,
+      "p95Before": 31.3,
+      "p95After": 15.68,
+      "correctedPixels": 119359,
+      "opaquePixels": 119869,
+      "outside48BeforePercent": 0.43
+    },
+    "cake_tiramisu_oreo": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 14.0,
+      "meanAfter": 7.6,
+      "p95Before": 30.36,
+      "p95After": 15.03,
+      "correctedPixels": 117505,
+      "opaquePixels": 120072,
+      "outside48BeforePercent": 2.14
+    },
+    "cake_tiramisu_keju": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 13.66,
+      "meanAfter": 6.85,
+      "p95Before": 29.02,
+      "p95After": 14.46,
+      "correctedPixels": 120334,
+      "opaquePixels": 120341,
+      "outside48BeforePercent": 0.01
+    },
+    "ico_frame": {
+      "correctedPixels": 0,
+      "note": "Frame green has no locked palette."
+    },
+    "ico_glaze_dark": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 20.27,
+      "meanAfter": 10.83,
+      "p95Before": 26.76,
+      "p95After": 13.38,
+      "correctedPixels": 3179,
+      "opaquePixels": 3262,
+      "outside48BeforePercent": 2.54
+    },
+    "ico_glaze_tiramisu": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 17.51,
+      "meanAfter": 8.78,
+      "p95Before": 30.56,
+      "p95After": 15.43,
+      "correctedPixels": 3311,
+      "opaquePixels": 3311,
+      "outside48BeforePercent": 0.0
+    },
+    "ico_topping_almond": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 30.55,
+      "meanAfter": 17.13,
+      "p95Before": 50.71,
+      "p95After": 50.71,
+      "correctedPixels": 2415,
+      "opaquePixels": 2601,
+      "outside48BeforePercent": 7.15
+    },
+    "ico_topping_scrumble_redvelvet": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 29.85,
+      "meanAfter": 17.04,
+      "p95Before": 53.07,
+      "p95After": 53.07,
+      "correctedPixels": 2344,
+      "opaquePixels": 2525,
+      "outside48BeforePercent": 7.17
+    },
+    "ico_topping_scrumble_greentea": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 29.53,
+      "meanAfter": 15.34,
+      "p95Before": 41.44,
+      "p95After": 20.64,
+      "correctedPixels": 2590,
+      "opaquePixels": 2632,
+      "outside48BeforePercent": 1.6
+    },
+    "ico_topping_oreo": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 21.57,
+      "meanAfter": 14.7,
+      "p95Before": 76.85,
+      "p95After": 76.85,
+      "correctedPixels": 3653,
+      "opaquePixels": 3966,
+      "outside48BeforePercent": 7.89
+    },
+    "ico_topping_keju": {
+      "metric": "Euclidean sRGB distance to nearest relevant locked swatch, opaque pixels",
+      "meanBefore": 21.88,
+      "meanAfter": 11.85,
+      "p95Before": 43.98,
+      "p95After": 21.68,
+      "correctedPixels": 2634,
+      "opaquePixels": 2732,
+      "outside48BeforePercent": 3.59
+    }
+  },
+  "videos": {
+    "glaze_dark_pour": {
+      "source": "glaze_dark_pour.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.566667",
+      "nb_frames": "77",
+      "bytes": 572723,
+      "decodedFrames": 77,
+      "startAsset": "cake_plain",
+      "endAsset": "cake_dark",
+      "firstVsStill": {
+        "maeRgb255": 22.72,
+        "foregroundMaeRgb255": 63.1,
+        "foregroundChangedOver20Percent": 96.13,
+        "silhouetteIoU": 0.3419,
+        "centroidShiftPx512": 3.19
+      },
+      "lastVsStill": {
+        "maeRgb255": 31.97,
+        "foregroundMaeRgb255": 86.99,
+        "foregroundChangedOver20Percent": 93.05,
+        "silhouetteIoU": 0.3395,
+        "centroidShiftPx512": 2.6
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 27.61,
+        "foregroundMaeRgb255": 66.17,
+        "foregroundChangedOver20Percent": 97.65,
+        "silhouetteIoU": 0.2858,
+        "centroidShiftPx512": 3.32
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 39.33,
+        "foregroundMaeRgb255": 92.43,
+        "foregroundChangedOver20Percent": 94.4,
+        "silhouetteIoU": 0.2847,
+        "centroidShiftPx512": 3.83
+      },
+      "firstVsLast": {
+        "maeRgb255": 4.3,
+        "foregroundMaeRgb255": 30.78,
+        "foregroundChangedOver20Percent": 31.47,
+        "silhouetteIoU": 0.9877,
+        "centroidShiftPx512": 0.87
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 25.58,
+        "p95DistanceBefore": 37.82,
+        "outside48Percent": 1.25,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.31,
+      "adjacentFrameMaeMax": 0.75
+    },
+    "glaze_tiramisu_pour": {
+      "source": "glaze_tiramisu_pour.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 340250,
+      "decodedFrames": 67,
+      "startAsset": "cake_plain",
+      "endAsset": "cake_tiramisu",
+      "firstVsStill": {
+        "maeRgb255": 23.48,
+        "foregroundMaeRgb255": 63.11,
+        "foregroundChangedOver20Percent": 95.19,
+        "silhouetteIoU": 0.338,
+        "centroidShiftPx512": 1.57
+      },
+      "lastVsStill": {
+        "maeRgb255": 21.6,
+        "foregroundMaeRgb255": 55.7,
+        "foregroundChangedOver20Percent": 95.34,
+        "silhouetteIoU": 0.3341,
+        "centroidShiftPx512": 1.15
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 27.69,
+        "foregroundMaeRgb255": 66.36,
+        "foregroundChangedOver20Percent": 96.57,
+        "silhouetteIoU": 0.2826,
+        "centroidShiftPx512": 2.64
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 25.46,
+        "foregroundMaeRgb255": 59.81,
+        "foregroundChangedOver20Percent": 95.45,
+        "silhouetteIoU": 0.2809,
+        "centroidShiftPx512": 3.79
+      },
+      "firstVsLast": {
+        "maeRgb255": 2.32,
+        "foregroundMaeRgb255": 17.16,
+        "foregroundChangedOver20Percent": 32.65,
+        "silhouetteIoU": 0.9869,
+        "centroidShiftPx512": 0.92
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 22.58,
+        "p95DistanceBefore": 39.31,
+        "outside48Percent": 1.49,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.15,
+      "adjacentFrameMaeMax": 0.37
+    },
+    "topping_almond_drop": {
+      "source": "topping_almond_drop.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 392876,
+      "decodedFrames": 67,
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_almond",
+      "firstVsStill": {
+        "maeRgb255": 32.55,
+        "foregroundMaeRgb255": 86.84,
+        "foregroundChangedOver20Percent": 95.34,
+        "silhouetteIoU": 0.3324,
+        "centroidShiftPx512": 2.82
+      },
+      "lastVsStill": {
+        "maeRgb255": 31.48,
+        "foregroundMaeRgb255": 83.28,
+        "foregroundChangedOver20Percent": 96.48,
+        "silhouetteIoU": 0.3304,
+        "centroidShiftPx512": 2.55
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 39.16,
+        "foregroundMaeRgb255": 92.04,
+        "foregroundChangedOver20Percent": 95.35,
+        "silhouetteIoU": 0.2804,
+        "centroidShiftPx512": 16.44
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 35.8,
+        "foregroundMaeRgb255": 83.84,
+        "foregroundChangedOver20Percent": 96.02,
+        "silhouetteIoU": 0.2805,
+        "centroidShiftPx512": 50.66
+      },
+      "firstVsLast": {
+        "maeRgb255": 1.46,
+        "foregroundMaeRgb255": 7.76,
+        "foregroundChangedOver20Percent": 6.37,
+        "silhouetteIoU": 0.9983,
+        "centroidShiftPx512": 0.05
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 22.55,
+        "p95DistanceBefore": 35.47,
+        "outside48Percent": 0.94,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.26,
+      "adjacentFrameMaeMax": 0.73
+    },
+    "topping_scrumble_redvelvet_drop": {
+      "source": "topping_scrumble_redvelvet_drop.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 421067,
+      "decodedFrames": 67,
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_scrumble_redvelvet",
+      "firstVsStill": {
+        "maeRgb255": 24.95,
+        "foregroundMaeRgb255": 65.43,
+        "foregroundChangedOver20Percent": 87.64,
+        "silhouetteIoU": 0.6514,
+        "centroidShiftPx512": 12.54
+      },
+      "lastVsStill": {
+        "maeRgb255": 25.11,
+        "foregroundMaeRgb255": 65.67,
+        "foregroundChangedOver20Percent": 90.06,
+        "silhouetteIoU": 0.6502,
+        "centroidShiftPx512": 12.57
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 31.34,
+        "foregroundMaeRgb255": 73.66,
+        "foregroundChangedOver20Percent": 89.96,
+        "silhouetteIoU": 0.5443,
+        "centroidShiftPx512": 1.97
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 32.06,
+        "foregroundMaeRgb255": 75.27,
+        "foregroundChangedOver20Percent": 92.13,
+        "silhouetteIoU": 0.5429,
+        "centroidShiftPx512": 32.17
+      },
+      "firstVsLast": {
+        "maeRgb255": 0.9,
+        "foregroundMaeRgb255": 3.21,
+        "foregroundChangedOver20Percent": 6.17,
+        "silhouetteIoU": 0.9988,
+        "centroidShiftPx512": 0.04
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 25.71,
+        "p95DistanceBefore": 38.38,
+        "outside48Percent": 0.55,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.56,
+      "adjacentFrameMaeMax": 1.44
+    },
+    "topping_scrumble_greentea_drop": {
+      "source": "topping_scrumble_greentea_drop.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 435233,
+      "decodedFrames": 67,
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_scrumble_greentea",
+      "firstVsStill": {
+        "maeRgb255": 26.43,
+        "foregroundMaeRgb255": 69.66,
+        "foregroundChangedOver20Percent": 89.94,
+        "silhouetteIoU": 0.553,
+        "centroidShiftPx512": 2.85
+      },
+      "lastVsStill": {
+        "maeRgb255": 26.51,
+        "foregroundMaeRgb255": 69.56,
+        "foregroundChangedOver20Percent": 92.11,
+        "silhouetteIoU": 0.5508,
+        "centroidShiftPx512": 2.93
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 33.68,
+        "foregroundMaeRgb255": 79.15,
+        "foregroundChangedOver20Percent": 91.67,
+        "silhouetteIoU": 0.4622,
+        "centroidShiftPx512": 7.05
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 33.84,
+        "foregroundMaeRgb255": 79.37,
+        "foregroundChangedOver20Percent": 93.98,
+        "silhouetteIoU": 0.4617,
+        "centroidShiftPx512": 2.23
+      },
+      "firstVsLast": {
+        "maeRgb255": 1.16,
+        "foregroundMaeRgb255": 5.15,
+        "foregroundChangedOver20Percent": 7.4,
+        "silhouetteIoU": 0.9986,
+        "centroidShiftPx512": 0.03
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 25.59,
+        "p95DistanceBefore": 38.17,
+        "outside48Percent": 1.01,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.56,
+      "adjacentFrameMaeMax": 1.26
+    },
+    "topping_oreo_drop": {
+      "source": "topping_oreo_drop.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 394606,
+      "decodedFrames": 67,
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_oreo",
+      "firstVsStill": {
+        "maeRgb255": 32.68,
+        "foregroundMaeRgb255": 87.15,
+        "foregroundChangedOver20Percent": 94.68,
+        "silhouetteIoU": 0.3188,
+        "centroidShiftPx512": 2.44
+      },
+      "lastVsStill": {
+        "maeRgb255": 33.19,
+        "foregroundMaeRgb255": 88.19,
+        "foregroundChangedOver20Percent": 96.5,
+        "silhouetteIoU": 0.3185,
+        "centroidShiftPx512": 2.45
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 40.83,
+        "foregroundMaeRgb255": 95.95,
+        "foregroundChangedOver20Percent": 96.67,
+        "silhouetteIoU": 0.2667,
+        "centroidShiftPx512": 66.31
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 39.51,
+        "foregroundMaeRgb255": 92.92,
+        "foregroundChangedOver20Percent": 96.76,
+        "silhouetteIoU": 0.2679,
+        "centroidShiftPx512": 7.29
+      },
+      "firstVsLast": {
+        "maeRgb255": 0.77,
+        "foregroundMaeRgb255": 4.73,
+        "foregroundChangedOver20Percent": 8.1,
+        "silhouetteIoU": 0.9967,
+        "centroidShiftPx512": 0.2
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 25.34,
+        "p95DistanceBefore": 37.23,
+        "outside48Percent": 1.01,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.42,
+      "adjacentFrameMaeMax": 1.3
+    },
+    "topping_keju_drop": {
+      "source": "topping_keju_drop.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 458769,
+      "decodedFrames": 67,
+      "startAsset": "cake_dark",
+      "endAsset": "cake_dark_keju",
+      "firstVsStill": {
+        "maeRgb255": 32.56,
+        "foregroundMaeRgb255": 87.08,
+        "foregroundChangedOver20Percent": 94.46,
+        "silhouetteIoU": 0.3412,
+        "centroidShiftPx512": 1.67
+      },
+      "lastVsStill": {
+        "maeRgb255": 31.46,
+        "foregroundMaeRgb255": 83.26,
+        "foregroundChangedOver20Percent": 97.05,
+        "silhouetteIoU": 0.3394,
+        "centroidShiftPx512": 1.35
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 39.41,
+        "foregroundMaeRgb255": 92.63,
+        "foregroundChangedOver20Percent": 95.25,
+        "silhouetteIoU": 0.2851,
+        "centroidShiftPx512": 2.81
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 37.46,
+        "foregroundMaeRgb255": 87.84,
+        "foregroundChangedOver20Percent": 97.23,
+        "silhouetteIoU": 0.2858,
+        "centroidShiftPx512": 3.42
+      },
+      "firstVsLast": {
+        "maeRgb255": 1.37,
+        "foregroundMaeRgb255": 8.25,
+        "foregroundChangedOver20Percent": 10.04,
+        "silhouetteIoU": 0.9972,
+        "centroidShiftPx512": 0.14
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 24.91,
+        "p95DistanceBefore": 38.64,
+        "outside48Percent": 2.24,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.36,
+      "adjacentFrameMaeMax": 0.97
+    },
+    "topping_almond_drop_tiramisu": {
+      "source": "topping_almond_drop_tiramisu.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 435129,
+      "decodedFrames": 67,
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_almond",
+      "firstVsStill": {
+        "maeRgb255": 18.79,
+        "foregroundMaeRgb255": 48.85,
+        "foregroundChangedOver20Percent": 93.08,
+        "silhouetteIoU": 0.5292,
+        "centroidShiftPx512": 0.84
+      },
+      "lastVsStill": {
+        "maeRgb255": 18.97,
+        "foregroundMaeRgb255": 49.68,
+        "foregroundChangedOver20Percent": 92.25,
+        "silhouetteIoU": 0.5253,
+        "centroidShiftPx512": 0.79
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 23.65,
+        "foregroundMaeRgb255": 55.56,
+        "foregroundChangedOver20Percent": 93.62,
+        "silhouetteIoU": 0.4443,
+        "centroidShiftPx512": 2.82
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 24.39,
+        "foregroundMaeRgb255": 56.76,
+        "foregroundChangedOver20Percent": 93.44,
+        "silhouetteIoU": 0.4409,
+        "centroidShiftPx512": 2.81
+      },
+      "firstVsLast": {
+        "maeRgb255": 1.45,
+        "foregroundMaeRgb255": 5.81,
+        "foregroundChangedOver20Percent": 10.69,
+        "silhouetteIoU": 0.9972,
+        "centroidShiftPx512": 0.15
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 20.66,
+        "p95DistanceBefore": 38.29,
+        "outside48Percent": 0.0,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.32,
+      "adjacentFrameMaeMax": 0.88
+    },
+    "topping_scrumble_redvelvet_drop_tiramisu": {
+      "source": "topping_scrumble_redvelvet_drop_tiramisu.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 249764,
+      "decodedFrames": 67,
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_scrumble_redvelvet",
+      "firstVsStill": {
+        "maeRgb255": 21.62,
+        "foregroundMaeRgb255": 55.88,
+        "foregroundChangedOver20Percent": 95.09,
+        "silhouetteIoU": 0.3362,
+        "centroidShiftPx512": 3.35
+      },
+      "lastVsStill": {
+        "maeRgb255": 23.89,
+        "foregroundMaeRgb255": 62.27,
+        "foregroundChangedOver20Percent": 96.74,
+        "silhouetteIoU": 0.3361,
+        "centroidShiftPx512": 3.46
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 25.47,
+        "foregroundMaeRgb255": 59.84,
+        "foregroundChangedOver20Percent": 95.45,
+        "silhouetteIoU": 0.2827,
+        "centroidShiftPx512": 2.92
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 28.18,
+        "foregroundMaeRgb255": 66.04,
+        "foregroundChangedOver20Percent": 97.19,
+        "silhouetteIoU": 0.2822,
+        "centroidShiftPx512": 2.76
+      },
+      "firstVsLast": {
+        "maeRgb255": 0.86,
+        "foregroundMaeRgb255": 6.27,
+        "foregroundChangedOver20Percent": 6.13,
+        "silhouetteIoU": 0.998,
+        "centroidShiftPx512": 0.08
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 24.0,
+        "p95DistanceBefore": 41.3,
+        "outside48Percent": 3.62,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.26,
+      "adjacentFrameMaeMax": 1.12
+    },
+    "topping_scrumble_greentea_drop_tiramisu": {
+      "source": "topping_scrumble_greentea_drop_tiramisu.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 479656,
+      "decodedFrames": 67,
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_scrumble_greentea",
+      "firstVsStill": {
+        "maeRgb255": 21.49,
+        "foregroundMaeRgb255": 55.48,
+        "foregroundChangedOver20Percent": 94.31,
+        "silhouetteIoU": 0.3413,
+        "centroidShiftPx512": 2.47
+      },
+      "lastVsStill": {
+        "maeRgb255": 22.16,
+        "foregroundMaeRgb255": 59.0,
+        "foregroundChangedOver20Percent": 97.1,
+        "silhouetteIoU": 0.3409,
+        "centroidShiftPx512": 2.54
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 25.35,
+        "foregroundMaeRgb255": 59.58,
+        "foregroundChangedOver20Percent": 94.97,
+        "silhouetteIoU": 0.2869,
+        "centroidShiftPx512": 3.13
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 26.8,
+        "foregroundMaeRgb255": 62.83,
+        "foregroundChangedOver20Percent": 97.38,
+        "silhouetteIoU": 0.2863,
+        "centroidShiftPx512": 3.13
+      },
+      "firstVsLast": {
+        "maeRgb255": 1.34,
+        "foregroundMaeRgb255": 4.51,
+        "foregroundChangedOver20Percent": 6.49,
+        "silhouetteIoU": 0.9983,
+        "centroidShiftPx512": 0.07
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 24.72,
+        "p95DistanceBefore": 40.84,
+        "outside48Percent": 3.29,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.46,
+      "adjacentFrameMaeMax": 0.82
+    },
+    "topping_oreo_drop_tiramisu": {
+      "source": "topping_oreo_drop_tiramisu.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 342471,
+      "decodedFrames": 67,
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_oreo",
+      "firstVsStill": {
+        "maeRgb255": 21.51,
+        "foregroundMaeRgb255": 55.63,
+        "foregroundChangedOver20Percent": 94.72,
+        "silhouetteIoU": 0.3433,
+        "centroidShiftPx512": 2.88
+      },
+      "lastVsStill": {
+        "maeRgb255": 24.16,
+        "foregroundMaeRgb255": 62.86,
+        "foregroundChangedOver20Percent": 97.01,
+        "silhouetteIoU": 0.3424,
+        "centroidShiftPx512": 2.67
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 25.41,
+        "foregroundMaeRgb255": 59.71,
+        "foregroundChangedOver20Percent": 95.34,
+        "silhouetteIoU": 0.2885,
+        "centroidShiftPx512": 3.06
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 28.54,
+        "foregroundMaeRgb255": 66.71,
+        "foregroundChangedOver20Percent": 97.4,
+        "silhouetteIoU": 0.2878,
+        "centroidShiftPx512": 4.24
+      },
+      "firstVsLast": {
+        "maeRgb255": 1.21,
+        "foregroundMaeRgb255": 8.48,
+        "foregroundChangedOver20Percent": 9.21,
+        "silhouetteIoU": 0.998,
+        "centroidShiftPx512": 0.06
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 23.85,
+        "p95DistanceBefore": 40.76,
+        "outside48Percent": 3.13,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.32,
+      "adjacentFrameMaeMax": 1.22
+    },
+    "topping_keju_drop_tiramisu": {
+      "source": "topping_keju_drop_tiramisu.mp4",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "duration": "2.233333",
+      "nb_frames": "67",
+      "bytes": 423734,
+      "decodedFrames": 67,
+      "startAsset": "cake_tiramisu",
+      "endAsset": "cake_tiramisu_keju",
+      "firstVsStill": {
+        "maeRgb255": 20.98,
+        "foregroundMaeRgb255": 54.96,
+        "foregroundChangedOver20Percent": 94.31,
+        "silhouetteIoU": 0.3412,
+        "centroidShiftPx512": 1.59
+      },
+      "lastVsStill": {
+        "maeRgb255": 21.96,
+        "foregroundMaeRgb255": 57.53,
+        "foregroundChangedOver20Percent": 96.28,
+        "silhouetteIoU": 0.3402,
+        "centroidShiftPx512": 1.47
+      },
+      "foregroundFitFirstVsStill": {
+        "maeRgb255": 25.16,
+        "foregroundMaeRgb255": 59.12,
+        "foregroundChangedOver20Percent": 95.13,
+        "silhouetteIoU": 0.2879,
+        "centroidShiftPx512": 1.53
+      },
+      "foregroundFitLastVsStill": {
+        "maeRgb255": 26.45,
+        "foregroundMaeRgb255": 61.81,
+        "foregroundChangedOver20Percent": 97.13,
+        "silhouetteIoU": 0.2879,
+        "centroidShiftPx512": 1.98
+      },
+      "firstVsLast": {
+        "maeRgb255": 0.89,
+        "foregroundMaeRgb255": 4.5,
+        "foregroundChangedOver20Percent": 10.16,
+        "silhouetteIoU": 0.9963,
+        "centroidShiftPx512": 0.3
+      },
+      "lastEndpointPalette": {
+        "meanDistanceBefore": 23.46,
+        "p95DistanceBefore": 38.51,
+        "outside48Percent": 1.44,
+        "normalized": false
+      },
+      "adjacentFrameMaeMean": 0.22,
+      "adjacentFrameMaeMax": 0.61
+    }
+  },
+  "missing": [],
+  "sharedCrop": [
+    75,
+    66,
+    1188,
+    1179
+  ],
+  "outputBytes": {
+    "cake_plain": 17570,
+    "cake_dark": 19134,
+    "cake_dark_almond": 22216,
+    "cake_dark_scrumble_redvelvet": 23234,
+    "cake_dark_scrumble_greentea": 23972,
+    "cake_dark_oreo": 23058,
+    "cake_dark_keju": 26534,
+    "cake_tiramisu": 19806,
+    "cake_tiramisu_almond": 21578,
+    "cake_tiramisu_scrumble_redvelvet": 23788,
+    "cake_tiramisu_scrumble_greentea": 23918,
+    "cake_tiramisu_oreo": 24668,
+    "cake_tiramisu_keju": 23118,
+    "ico_frame": 4806,
+    "ico_glaze_dark": 2414,
+    "ico_glaze_tiramisu": 2786,
+    "ico_topping_almond": 2864,
+    "ico_topping_scrumble_redvelvet": 3444,
+    "ico_topping_scrumble_greentea": 3408,
+    "ico_topping_oreo": 3352,
+    "ico_topping_keju": 3362
+  }
+}
